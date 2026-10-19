@@ -92,7 +92,7 @@ document.addEventListener('DOMContentLoaded', function() {
     // Configuración de traducciones
     const translations = {
         es: {
-            title: "SGM Cleaning Services - Servicios de Mantenimiento y Limpieza",
+            title: "SGML Clean Solutions - Servicios de Mantenimiento y Limpieza",
             inicio: "Inicio",
             nosotros: "Nosotros",
             servicios: "Servicios",
@@ -110,7 +110,7 @@ document.addEventListener('DOMContentLoaded', function() {
             contact: {
                 title: "Contacto",
                 phone: "Teléfono: +1(954) 245-1566",
-                email: "Email: info@sgmcleansolutions.com",
+                email: "Email: info@sgmlcleansolutions.com",
                 address: "Dirección: 86 Agawam St, Lowell Massachusetts"
             },
             links: "Enlaces Rápidos",
@@ -139,7 +139,7 @@ document.addEventListener('DOMContentLoaded', function() {
             }
         },
         en: {
-            title: "SGM Clean Solutions - Floor Maintenance and Cleaning Services",
+            title: "SGML Clean Solutions - Floor Maintenance and Cleaning Services",
             inicio: "Home",
             nosotros: "About Us",
             servicios: "Services",
@@ -157,7 +157,7 @@ document.addEventListener('DOMContentLoaded', function() {
             contact: {
                 title: "Contact",
                 phone: "Phone: +1(954) 245-1566",
-                email: "Email: info@sgmcleansolutions.com",
+                email: "Email: info@sgmlcleansolutions.com",
                 address: "Address: 86 Agawam St, Lowell Massachusetts"
             },
             links: "Quick Links",
@@ -520,5 +520,5 @@ document.addEventListener('DOMContentLoaded', function() {
         document.head.appendChild(link);
     });
 
-    console.log('SGM Cleaning Services - Script loaded successfully');
+    console.log('SGML Clean Solutions - Script loaded successfully');
 });
