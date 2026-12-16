@@ -220,3 +220,57 @@ After-hours service, zero downtime
 - No toques nada durante los primeros 3 a 4 días.
 - **Al día 7:** apaga el anuncio con el costo por resultado más alto.
 - Responde cada mensaje en menos de 5 minutos.
+
+---
+
+## AD 4 · Carrusel (8 tarjetas · diner + pub)
+
+Archivos: `carrusel/carrusel_01.jpg` a `carrusel_08.jpg` (1080x1350). Súbelas en este orden. No se nombra a ningún restaurante.
+
+### Texto principal (es uno solo para todo el carrusel)
+
+**1**
+```
+Your floor can't shine under old wax. Swipe to see how we fix it. 👉
+
+1 · Strip the old, yellowed wax
+2 · Lift it out, edge to edge
+3 · Refinish with thin, even coats
+
+Same process at a 1950s-style diner and a seafood pub, both done after closing.
+
+📲 Text (978) 259-2353 for a free walkthrough.
+```
+
+**2**
+```
+Two restaurants. Two very different floors. Same result: real shine. ✨
+
+We strip, scrub and refinish after hours, so you never lose a shift.
+Restaurants · Bars · Nightclubs · MA & NH
+
+📲 Text (978) 259-2353
+```
+
+### Título y descripción de cada tarjeta
+
+| # | Título | Descripción |
+|---|---|---|
+| 1 | Your Floor Can't Shine Under Old Wax | Swipe to see the fix |
+| 2 | Step 1 · Strip | After closing, zero downtime |
+| 3 | Step 2 · Lift It Out | Every tile, edge to edge |
+| 4 | Step 3 · Refinish | Thin, even coats |
+| 5 | The Diner · Before & After | Same angle, no new tiles |
+| 6 | The Pub · Black Floor Shine | Mirror finish |
+| 7 | The Bar · Ready for the Next Shift | After-hours service |
+| 8 | Text (978) 259-2353 | Free walkthrough & quote |
+
+En Meta, desactiva "Mostrar automáticamente primero las tarjetas con mejor rendimiento", porque el carrusel cuenta una historia en orden.
+
+---
+
+## Estructura final recomendada
+
+**1 campaña → 1 conjunto → 4 anuncios:** AD 1 (reel principal), AD 2 (reel de los 3 signos), AD 3 (antes/después) y AD 4 (carrusel).
+
+Si el presupuesto es menor de unos $10 al día, deja solo AD 1, AD 3 y AD 4.
