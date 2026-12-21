@@ -1,17 +1,24 @@
 # Clau Cleaning Corp · Contenido 21 dic 2026 – 3 ene 2027
 
-Todo sin música (sonido real de las máquinas, medio-bajo) y sin voz. Ningún cliente nombrado; el logo del cliente que aparecía en un video se dejó fuera.
+Todo sin música (sonido real de las máquinas, medio-bajo) y sin voz. El cliente de la clínica de rehabilitación (logo NRH en el reel B y en el carrusel) **dio permiso** para publicar.
 
 | Fecha | Pieza | Archivo |
 |---|---|---|
-| Mar 22 dic | Reel A · Turno de noche (hook 83.0) | `reel_A_turno_de_noche.mp4` + `portada_A_turno_de_noche.jpg` |
+| **Lun 21 dic (hoy)** | Reel A · Turno de noche (hook 83.0) | `reel_A_turno_de_noche.mp4` + `portada_A_turno_de_noche.jpg` |
+| Mar 22 dic | Carrusel · Qué cubre 1 turno de noche (6 fotos) | `carrusel/carrusel_01-06.jpg` |
 | Mié 23 dic | Reel B · Tapete de entrada (hook 81.4) | `reel_B_tapete_de_entrada.mp4` + `portada_B_tapete_de_entrada.jpg` |
-| Jue 24 dic | Post Navidad (feed + compartir a historias) | `post_navidad_1080x1350.jpg` |
+| Jue 24 dic | Post Navidad (feed + historias) | `post_navidad_1080x1350.jpg` |
+| Sáb 26 dic | Reel de alfombras ya hecho | `clau_reels_alfombra/reel_3_judge_by_color.mp4` |
 | Lun 28 dic | Reel C · Listos para enero (hook 84.4) | `reel_C_listos_para_enero.mp4` + `portada_C_listos_para_enero.jpg` |
-| Mié 30 dic | Reel ya hecho de alfombras (si aún no se publicó) | `clau_reels_alfombra/reel_3_judge_by_color.mp4` |
+| Mar 29 dic | Reel de alfombras ya hecho | `clau_reels_alfombra/reel_1_dirty_water.mp4` |
 | Jue 31 dic | Post Año Nuevo (feed + historias) | `post_ano_nuevo_1080x1350.jpg` |
+| Vie 2 ene | Reel de alfombras ya hecho | `clau_reels_alfombra/reel_2_stop_renting.mp4` |
 
-Mejor hora: 7:00–8:30 a.m. o 12:00–1:00 p.m. (los gerentes de oficinas y clínicas revisan antes de empezar y al almuerzo).
+Si alguno de los reels de alfombras ya se publicó, reemplázalo compartiendo a historias el reel A, B o C.
+
+Mejor hora: 7:00–8:30 a.m. o 12:00–1:00 p.m. Hoy, si ya pasó la mañana, publica a las 12:00–1:00 p.m. o 5:30–6:30 p.m.
+
+En el reel B y el carrusel puedes etiquetar la cuenta del cliente (colaboración o etiqueta en la foto) para llegar a su audiencia.
 
 ## Reel A · Turno de noche
 ```
@@ -24,6 +31,22 @@ Northern MA & Southern NH · Hablamos español
 📞 Call or text 978-328-2406 for a free walkthrough.
 
 #commercialcleaning #medicalofficecleaning #janitorialservices #nightshift #cleaningcrew #massachusetts #newhampshire #claucleaningcorp
+```
+
+## Carrusel · Qué cubre 1 turno de noche
+```
+What 1 night shift covers in a clinic. Swipe >>
+
+1. Floors, mopped room by room
+2. Corners, vacuumed under every desk
+3. Restrooms, sanitized & restocked
+4. Entrance mats, edge to edge
+
+All done after closing, so you open to a clean clinic.
+📞 Call or text 978-328-2406 for a free walkthrough.
+Northern MA & Southern NH · Hablamos español
+
+#medicalofficecleaning #clinicclean #janitorialservices #commercialcleaning #nightshift #massachusetts #newhampshire #claucleaningcorp
 ```
 
 ## Reel B · Tapete de entrada
