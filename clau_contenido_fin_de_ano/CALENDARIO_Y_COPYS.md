@@ -1,6 +1,6 @@
 # Clau Cleaning Corp · Contenido 21 dic 2026 – 3 ene 2027
 
-Todo sin música (sonido real de las máquinas, medio-bajo) y sin voz. El cliente de la clínica de rehabilitación (logo NRH en el reel B y en el carrusel) **dio permiso** para publicar.
+Todo sin música, incluidos los 3 reels de alfombras (sonido real de las máquinas, medio-bajo) y sin voz. El cliente de la clínica de rehabilitación (logo NRH en el reel B y en el carrusel) **dio permiso** para publicar.
 
 | Fecha | Pieza | Archivo |
 |---|---|---|
