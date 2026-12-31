@@ -80,3 +80,43 @@ And to every client who trusts us: thank you. See you in 2027.
 
 #HappyNewYear #2027 #OurTeam #CommercialCleaning #ClauCleaningCorp
 ```
+
+---
+
+# Clau · opciones nuevas (D, E, F)
+
+## Clau · D (fuegos artificiales)
+```
+Happy New Year from Clau Cleaning Corp! 🎆
+
+Thank you for trusting us in 2026. Here's to a healthy, spotless new year for every team we clean for.
+
+📞 978-328-2406 · claucleaningcorp.com
+Hablamos español. ¡Feliz Año Nuevo!
+
+#HappyNewYear #2027 #CommercialCleaning #JanitorialServices #MedicalCleaning #ClauCleaningCorp
+```
+
+## Clau · E (brindis)
+```
+Cheers to a spotless 2027! 🥂
+
+Thank you to every clinic, school, church and office that trusted us this year. We can't wait to keep your spaces healthy and ready in the new one.
+
+📞 978-328-2406 · claucleaningcorp.com
+¡Feliz Año Nuevo!
+
+#HappyNewYear #Cheers #2027 #CommercialCleaning #ClauCleaningCorp
+```
+
+## Clau · F (arco, foto real)
+```
+Every night in 2026, our team left clinics, schools and churches ready for the morning. ✨
+
+Thank you for trusting us. Happy New Year from all of us at Clau Cleaning Corp!
+
+📞 978-328-2406 · claucleaningcorp.com
+¡Feliz Año Nuevo!
+
+#HappyNewYear #2027 #OurTeam #ChurchCleaning #CommercialCleaning #ClauCleaningCorp
+```
